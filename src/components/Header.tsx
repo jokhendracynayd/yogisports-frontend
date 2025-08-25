@@ -383,13 +383,13 @@ export function Header() {
               </div>
             </div>
 
-            <Link 
+            {/* <Link 
               href="/deals" 
               className={`text-sm lg:text-base text-gray-700 dark:text-gray-200 hover:text-primary dark:hover:text-primary-light font-medium transition-colors relative ${pathname === '/deals' ? 'text-primary dark:text-primary-light' : ''}`}
             >
               Deals
               <span className="absolute -top-2 -right-2 bg-[#d44506] text-white text-[10px] lg:text-xs font-bold px-1 py-0.5 rounded-full">Hot</span>
-            </Link>
+            </Link> */}
             
             <Link 
               href="/new-arrivals" 
@@ -398,12 +398,12 @@ export function Header() {
               New Arrivals
             </Link>
             
-            <Link 
+            {/* <Link 
               href="/bestsellers" 
               className={`text-sm lg:text-base text-gray-700 dark:text-gray-200 hover:text-primary dark:hover:text-primary-light font-medium transition-colors ${pathname === '/bestsellers' ? 'text-primary dark:text-primary-light' : ''}`}
             >
               Best Sellers
-            </Link>
+            </Link> */}
           </nav>
 
           {/* Search bar - hidden on mobile, visible on desktop */}
